@@ -1,0 +1,41 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+# notebooks
+.ipynb_checkpoints/
+
+# === Node / Web ===
+node_modules/
+.next/
+dist/
+build/
+coverage/
+.npmrc
+
+# === C/C++ / PlatformIO / ESP32 ===
+.pio/
+.cmake/
+CMakeFiles/
+cmake-build-*/
+*.elf
+*.bin
+*.map
+
+# === IDEs ===
+.vscode/
+.idea/
+
+# === SO ===
+.DS_Store
+Thumbs.db
+
+# === Datos pesados (ajusta a tu caso) ===
+data/
+datasets/
+outputs/
+logs/
